@@ -10,3 +10,10 @@ presentation material.
 The video shows the qualitative PCA fly-through of the Block C encoder-alignment
 experiment. The PCA basis is fitted on the host FP32 latents and then reused to
 project the host Q8 and compiled Q8 / NPU latents.
+
+## Block D.3 CarRacing firmware evaluation
+
+- `carracing_d3_best_mcu_eval.mp4`
+
+The video shows a qualitative CarRacing-v3 evaluation episode for the
+best MCU-selected firmware checkpoint from Experiment D.3.
