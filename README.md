@@ -17,3 +17,11 @@ project the host Q8 and compiled Q8 / NPU latents.
 
 The video shows a qualitative CarRacing-v3 evaluation episode for the
 best MCU-selected firmware checkpoint from Experiment D.3.
+
+## Additional case study: Super Mario Bros v1-1
+
+- `supermario_v1_1_mcu_flag_eval_x2.mp4`
+
+The video shows the firmware evaluation rollout for the exploratory
+Super Mario Bros v1-1 case study. Playback is sped up by 2x relative to
+the recorded evaluation episode.
